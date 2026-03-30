@@ -11,8 +11,8 @@
 <br/>
 
 <!-- Badges -->
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
-[![Gmail](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your@email.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/deepali-madala)
+[![Gmail](https://img.shields.io/badge/Email-Reach%20Out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](deepalimadala@gmail.com)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](#)
 
 <br/>
@@ -26,7 +26,7 @@
 ```python
 class Deepali:
     role        = "AI / ML Engineer"
-    location    = "Hyderabad, India 🇮🇳"
+    location    = "Vijayawada, India 🇮🇳"
     education   = "BSc in Artificial Intelligence & Machine Learning"
     dream       = "Senior Research Scientist @ ESA | CERN | NASA"
     
